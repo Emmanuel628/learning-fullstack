@@ -1,0 +1,22 @@
+2026-02-08 22:09:01.169 [info] 
+
+
+
+
+2026-02-08 22:09:01.169 [error] Error: Unable to retrieve mac address (unexpected format)
+    at RU (file:///home/spiral/.vscode-server/bin/848b80aeb52026648a8ff9f7c45a9b0a80641e2e/out/server-main.js:71:49645)
+    at OU (file:///home/spiral/.vscode-server/bin/848b80aeb52026648a8ff9f7c45a9b0a80641e2e/out/server-main.js:71:50022)
+    at async file:///home/spiral/.vscode-server/bin/848b80aeb52026648a8ff9f7c45a9b0a80641e2e/out/server-main.js:71:49939
+    at async Promise.all (index 2)
+    at async mV (file:///home/spiral/.vscode-server/bin/848b80aeb52026648a8ff9f7c45a9b0a80641e2e/out/server-main.js:189:417)
+    at async IV (file:///home/spiral/.vscode-server/bin/848b80aeb52026648a8ff9f7c45a9b0a80641e2e/out/server-main.js:190:1151)
+    at async file:///home/spiral/.vscode-server/bin/848b80aeb52026648a8ff9f7c45a9b0a80641e2e/out/server-main.js:222:2493
+    at async Server.<anonymous> (file:///home/spiral/.vscode-server/bin/848b80aeb52026648a8ff9f7c45a9b0a80641e2e/out/server-main.js:231:87)
+2026-02-08 22:09:01.171 [info] Extension host agent started.
+2026-02-08 22:09:01.273 [info] [127.0.0.1][08395230][ManagementConnection] New connection established.
+2026-02-08 22:09:02.891 [info] ComputeTargetPlatform: linux-x64
+2026-02-08 22:09:02.919 [info] [127.0.0.1][4193fd77][ExtensionHostConnection] New connection established.
+2026-02-08 22:09:03.377 [info] [127.0.0.1][4193fd77][ExtensionHostConnection] <158> Launched Extension Host Process.
+2026-02-08 22:09:12.616 [error] #1: https://main.vscode-cdn.net/extensions/marketplace.json - error GET getaddrinfo EAI_AGAIN main.vscode-cdn.net
+2026-02-08 22:09:14.890 [error] #2: https://mobile.events.data.microsoft.com/OneCollector/1.0?cors=true&content-type=application/x-json-stream - error POST getaddrinfo EAI_AGAIN mobile.events.data.microsoft.com
+2026-02-08 22:09:27.569 [error] #3: https://mobile.events.data.microsoft.com/OneCollector/1.0?cors=true&content-type=application/x-json-stream - error POST getaddrinfo EAI_AGAIN mobile.events.data.microsoft.com

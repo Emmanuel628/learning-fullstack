@@ -1,0 +1,13 @@
+2026-02-08 22:09:17.810 [info] Extension host with pid 158 started
+2026-02-08 22:09:17.951 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-08 22:09:18.201 [info] Lock '/home/spiral/.vscode-server/data/User/workspaceStorage/5ae14bc4c471c4a5fe41a60b3d3cc5f8/vscode.lock': Lock acquired.
+2026-02-08 22:09:18.391 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-02-08 22:09:18.478 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-02-08 22:09:18.479 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-02-08 22:09:19.346 [info] Eager extensions activated
+2026-02-08 22:09:19.346 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-02-08 22:09:19.348 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-02-08 22:38:12.142 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-02-08 22:38:17.884 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-08 22:38:17.892 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-08 22:38:17.894 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
